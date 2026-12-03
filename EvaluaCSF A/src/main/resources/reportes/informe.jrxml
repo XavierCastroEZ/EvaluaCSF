@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="informe" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="30" rightMargin="30" topMargin="30" bottomMargin="30">
+  <style name="base" isDefault="true" fontName="SansSerif" fontSize="8" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="false"/>
+  <parameter name="EVALUACION" class="java.lang.String"/>
+  <parameter name="ORGANIZACION" class="java.lang.String"/>
+  <parameter name="RESPONSABLE" class="java.lang.String"/>
+  <parameter name="FECHA" class="java.lang.String"/>
+  <parameter name="ESTADO" class="java.lang.String"/>
+  <parameter name="GLOBAL" class="java.lang.String"/>
+  <parameter name="NIVEL_GLOBAL" class="java.lang.String"/>
+  <parameter name="NIVEL_OBJETIVO" class="java.lang.String"/>
+  <parameter name="AVANCE" class="java.lang.String"/>
+  <parameter name="GENERADO" class="java.lang.String"/>
+  <parameter name="GRAFICO" class="java.awt.Image"/>
+  <field name="funcion" class="java.lang.String"/>
+  <field name="codigo" class="java.lang.String"/>
+  <field name="descripcion" class="java.lang.String"/>
+  <field name="proceso" class="java.lang.String"/>
+  <field name="politica" class="java.lang.String"/>
+  <field name="documentacion" class="java.lang.String"/>
+  <field name="automatizacion" class="java.lang.String"/>
+  <field name="puntaje" class="java.lang.String"/>
+  <group name="grpFuncion">
+    <groupExpression><![CDATA[$F{funcion}]]></groupExpression>
+    <groupHeader>
+      <band height="24">
+        <rectangle>
+          <reportElement x="0" y="4" width="535" height="18" backcolor="#1F4E79" forecolor="#1F4E79"/>
+        </rectangle>
+        <textField>
+          <reportElement x="6" y="4" width="523" height="18" forecolor="#FFFFFF"/>
+          <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+          <textFieldExpression><![CDATA[$F{funcion}]]></textFieldExpression>
+        </textField>
+      </band>
+    </groupHeader>
+  </group>
+  <title>
+    <band height="330">
+      <staticText>
+        <reportElement x="0" y="0" width="535" height="26"/>
+        <textElement><font size="18" isBold="true"/></textElement>
+        <text><![CDATA[Informe de evaluación NIST CSF 2.0]]></text>
+      </staticText>
+      <textField>
+        <reportElement x="0" y="28" width="535" height="14"/>
+        <textElement><font size="10" isBold="true"/></textElement>
+        <textFieldExpression><![CDATA[$P{EVALUACION}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="0" y="46" width="535" height="12"/>
+        <textFieldExpression><![CDATA["Organización: " + $P{ORGANIZACION} + "   ·   Responsable: " + $P{RESPONSABLE} + "   ·   Fecha: " + $P{FECHA} + "   ·   Estado: " + $P{ESTADO}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="0" y="62" width="535" height="22"/>
+        <textElement verticalAlignment="Middle"><font size="14" isBold="true"/></textElement>
+        <textFieldExpression><![CDATA["Madurez global: " + $P{GLOBAL} + "   ·   " + $P{NIVEL_GLOBAL}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="0" y="86" width="535" height="12"/>
+        <textFieldExpression><![CDATA["Nivel objetivo: " + $P{NIVEL_OBJETIVO} + "   ·   Avance de la evaluación: " + $P{AVANCE}]]></textFieldExpression>
+      </textField>
+      <image scaleImage="RetainShape" hAlign="Center" vAlign="Middle">
+        <reportElement x="0" y="104" width="535" height="215"/>
+        <imageExpression><![CDATA[$P{GRAFICO}]]></imageExpression>
+      </image>
+    </band>
+  </title>
+  <columnHeader>
+    <band height="18">
+      <rectangle><reportElement x="0" y="0" width="535" height="16" backcolor="#D9E2F3" forecolor="#D9E2F3"/></rectangle>
+      <staticText><reportElement x="2" y="0" width="52" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Control]]></text></staticText>
+      <staticText><reportElement x="58" y="0" width="190" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Descripción]]></text></staticText>
+      <staticText><reportElement x="252" y="0" width="62" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Proceso]]></text></staticText>
+      <staticText><reportElement x="318" y="0" width="52" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Política]]></text></staticText>
+      <staticText><reportElement x="374" y="0" width="62" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Documentación]]></text></staticText>
+      <staticText><reportElement x="440" y="0" width="58" height="16"/><textElement verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Automatización]]></text></staticText>
+      <staticText><reportElement x="500" y="0" width="35" height="16"/><textElement textAlignment="Right" verticalAlignment="Middle"><font isBold="true"/></textElement><text><![CDATA[Puntaje]]></text></staticText>
+    </band>
+  </columnHeader>
+  <detail>
+    <band height="14" splitType="Stretch">
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="2" y="1" width="52" height="12"/>
+        <textFieldExpression><![CDATA[$F{codigo}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="58" y="1" width="190" height="12"/>
+        <textFieldExpression><![CDATA[$F{descripcion}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="252" y="1" width="62" height="12"/>
+        <textFieldExpression><![CDATA[$F{proceso}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="318" y="1" width="52" height="12"/>
+        <textFieldExpression><![CDATA[$F{politica}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="374" y="1" width="62" height="12"/>
+        <textFieldExpression><![CDATA[$F{documentacion}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="440" y="1" width="58" height="12"/>
+        <textFieldExpression><![CDATA[$F{automatizacion}]]></textFieldExpression>
+      </textField>
+      <textField textAdjust="StretchHeight">
+        <reportElement stretchType="RelativeToTallestObject" x="500" y="1" width="35" height="12"/>
+        <textElement textAlignment="Right"/>
+        <textFieldExpression><![CDATA[$F{puntaje}]]></textFieldExpression>
+      </textField>
+    </band>
+  </detail>
+  <pageFooter>
+    <band height="16">
+      <textField>
+        <reportElement x="0" y="2" width="400" height="12" forecolor="#666666"/>
+        <textElement><font size="7"/></textElement>
+        <textFieldExpression><![CDATA["Generado el " + $P{GENERADO}]]></textFieldExpression>
+      </textField>
+      <textField>
+        <reportElement x="435" y="2" width="100" height="12" forecolor="#666666"/>
+        <textElement textAlignment="Right"><font size="7"/></textElement>
+        <textFieldExpression><![CDATA["Página " + $V{PAGE_NUMBER}]]></textFieldExpression>
+      </textField>
+    </band>
+  </pageFooter>
+</jasperReport>

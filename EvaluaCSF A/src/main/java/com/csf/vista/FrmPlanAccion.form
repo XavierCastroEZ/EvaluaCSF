@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="3"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="16" pref="16" max="16" attributes="0"/>
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="lblTitulo" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Component id="chkSoloBrechas" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Component id="lblObjetivo" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Component id="scrBrechas" alignment="0" max="32767" attributes="0"/>
+            <Component id="lblControl" alignment="0" min="-2" max="-2" attributes="0"/>
+            <Group type="102" alignment="0" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblAnio1" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblAnio2" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblAnio3" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblAnio4" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblAnio5" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="txtPresup1" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
+                <Component id="txtPresup2" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
+                <Component id="txtPresup3" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
+                <Component id="txtPresup4" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
+                <Component id="txtPresup5" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="18" pref="18" max="18" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="lblPlan1" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblPlan2" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblPlan3" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblPlan4" alignment="0" min="-2" max="-2" attributes="0"/>
+                <Component id="lblPlan5" alignment="0" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="txtPlan1" alignment="0" max="32767" attributes="0"/>
+                <Component id="txtPlan2" alignment="0" max="32767" attributes="0"/>
+                <Component id="txtPlan3" alignment="0" max="32767" attributes="0"/>
+                <Component id="txtPlan4" alignment="0" max="32767" attributes="0"/>
+                <Component id="txtPlan5" alignment="0" max="32767" attributes="0"/>
+              </Group>
+            </Group>
+            <Group type="102" alignment="0" attributes="0">
+              <Component id="btnGuardar" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+            </Group>
+          </Group>
+          <EmptySpace min="16" pref="16" max="16" attributes="0"/>
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" alignment="0" attributes="0">
+          <EmptySpace min="16" pref="16" max="16" attributes="0"/>
+          <Component id="lblTitulo" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Component id="chkSoloBrechas" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Component id="lblObjetivo" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Component id="scrBrechas" pref="200" max="32767" attributes="0"/>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Component id="lblControl" min="-2" max="-2" attributes="0"/>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Group type="102" attributes="0">
+            <Group type="103" groupAlignment="3" attributes="0">
+              <Component id="lblAnio1" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPresup1" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="lblPlan1" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPlan1" alignment="3" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+            <Group type="103" groupAlignment="3" attributes="0">
+              <Component id="lblAnio2" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPresup2" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="lblPlan2" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPlan2" alignment="3" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+            <Group type="103" groupAlignment="3" attributes="0">
+              <Component id="lblAnio3" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPresup3" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="lblPlan3" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPlan3" alignment="3" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+            <Group type="103" groupAlignment="3" attributes="0">
+              <Component id="lblAnio4" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPresup4" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="lblPlan4" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPlan4" alignment="3" min="-2" max="-2" attributes="0"/>
+            </Group>
+            <EmptySpace min="6" pref="6" max="6" attributes="0"/>
+            <Group type="103" groupAlignment="3" attributes="0">
+              <Component id="lblAnio5" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPresup5" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="lblPlan5" alignment="3" min="-2" max="-2" attributes="0"/>
+              <Component id="txtPlan5" alignment="3" min="-2" max="-2" attributes="0"/>
+            </Group>
+          </Group>
+          <EmptySpace min="8" pref="8" max="8" attributes="0"/>
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="btnGuardar" alignment="3" min="-2" max="-2" attributes="0"/>
+          </Group>
+          <EmptySpace min="16" pref="16" max="16" attributes="0"/>
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblTitulo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Paso 5 &#xb7; Plan de acci&#xf3;n y presupuesto"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JCheckBox" name="chkSoloBrechas">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Mostrar solo los controles por debajo del nivel objetivo"/>
+        <Property name="selected" type="boolean" value="true"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="chkSoloBrechasActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblObjetivo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value=" "/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scrBrechas">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="tblBrechas">
+          <Properties>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="7" rowCount="0">
+                <Column editable="false" title="N.&#xba;" type="java.lang.Object"/>
+                <Column editable="false" title="C&#xf3;digo" type="java.lang.Object"/>
+                <Column editable="false" title="Control" type="java.lang.Object"/>
+                <Column editable="false" title="Puntaje" type="java.lang.Object"/>
+                <Column editable="false" title="Nivel" type="java.lang.Object"/>
+                <Column editable="false" title="Prioridad" type="java.lang.Object"/>
+                <Column editable="false" title="Responsable" type="java.lang.Object"/>
+              </Table>
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lblControl">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Seleccione un control de la tabla"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAnio1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Presupuesto a&#xf1;o 1:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPresup1">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPlan1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Plan a&#xf1;o 1:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPlan1">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAnio2">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Presupuesto a&#xf1;o 2:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPresup2">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPlan2">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Plan a&#xf1;o 2:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPlan2">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAnio3">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Presupuesto a&#xf1;o 3:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPresup3">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPlan3">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Plan a&#xf1;o 3:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPlan3">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAnio4">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Presupuesto a&#xf1;o 4:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPresup4">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPlan4">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Plan a&#xf1;o 4:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPlan4">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblAnio5">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Presupuesto a&#xf1;o 5:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPresup5">
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblPlan5">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Plan a&#xf1;o 5:"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtPlan5">
+    </Component>
+    <Component class="javax.swing.JButton" name="btnGuardar">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Guardar presupuesto y plan"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnGuardarActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>
